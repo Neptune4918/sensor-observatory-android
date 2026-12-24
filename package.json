@@ -1,0 +1,31 @@
+{
+  "name": "sensor-observatory-android",
+  "version": "1.0.0",
+  "description": "",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "dev": "npm run build:css && tauri dev",
+    "build": "tauri build",
+    "build:css": "tailwindcss -c ./tailwind.config.js -i ./tailwind.input.css -o ./src/tailwind.generated.css --minify",
+    "tauri": "tauri"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Neptune4918/sensor-observatory-android.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Neptune4918/sensor-observatory-android/issues"
+  },
+  "homepage": "https://github.com/Neptune4918/sensor-observatory-android#readme",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0"
+  }
+}

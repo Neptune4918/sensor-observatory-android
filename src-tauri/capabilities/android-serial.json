@@ -1,0 +1,16 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "android-serial",
+  "description": "USB serial access for the Android Sensor Observatory window.",
+  "windows": ["main"],
+  "platforms": ["android"],
+  "permissions": [
+    "serialplugin:allow-available-ports",
+    "serialplugin:allow-open",
+    "serialplugin:allow-close",
+    "serialplugin:allow-read",
+    "serialplugin:allow-write",
+    "dialog:allow-save",
+    "fs:allow-write-text-file"
+  ]
+}
